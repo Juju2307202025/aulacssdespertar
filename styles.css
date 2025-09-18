@@ -1,0 +1,19 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: darkgray;
+    margin: 0;
+    padding:0;
+}
+header {
+    background-color: purple;
+    color: white 0, 0, 0;
+    padding: 10px;
+}
+a {
+    color: black (0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover
+    color: black (0, 0, 0);
